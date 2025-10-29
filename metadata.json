@@ -1,0 +1,7 @@
+{
+  "name": "Ambient AI Clinical Scribe",
+  "description": "An AI-powered clinical scribe that listens to doctor-patient conversations, transcribes them, and uses the Gemini API to extract and categorize key medical entities like symptoms, diagnoses, and medications.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
